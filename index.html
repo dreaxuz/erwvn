@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>erwvnreps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #000;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 36px 16px 64px;
+      color: #fff;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    /* ── PROFILE ── */
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #222;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+    }
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .profile-info {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .profile-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: #fff;
+      letter-spacing: 0.5px;
+    }
+    .profile-socials {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .social-icon:hover { opacity: 0.75; }
+    .social-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* ── SECTION LABEL ── */
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: 2px;
+      text-align: center;
+      color: #fff;
+      margin: 28px 0 14px;
+      text-transform: uppercase;
+      /* outlined / stroke style like the image */
+      -webkit-text-stroke: 1px #fff;
+    }
+
+    /* ── CARDS ── */
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border-radius: 18px;
+      padding: 14px 20px;
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 2px 12px rgba(255,255,255,0.05);
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(255,255,255,0.12);
+    }
+    .card:active { transform: scale(0.98); }
+
+    .card-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .card-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .card-body {
+      flex: 1;
+      text-align: center;
+    }
+    .card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 14px;
+      color: #000;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1.3;
+    }
+    .card-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      color: #222;
+      margin-top: 3px;
+      line-height: 1.3;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="profile">
+    <div class="avatar">👤</div>
+    <div class="profile-info">
+      <div class="profile-name">erwvnreps</div>
+      <div class="profile-socials">
+        <!-- Instagram -->
+        <a class="social-icon" href="https://www.instagram.com/litbuy_officiel?igsh=MWF0eTgxdTU4YjZjYQ%3D%3D&utm_source=qr" target="_blank" rel="noopener" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="ig" cx="30%" cy="107%" r="150%">
+                <stop offset="0%" stop-color="#fdf497"/>
+                <stop offset="5%" stop-color="#fdf497"/>
+                <stop offset="45%" stop-color="#fd5949"/>
+                <stop offset="60%" stop-color="#d6249f"/>
+                <stop offset="90%" stop-color="#285AEB"/>
+              </radialGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/>
+            <circle cx="12" cy="12" r="4.5" stroke="#fff" stroke-width="1.8" fill="none"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION : REF/LIENS -->
+  <div class="section-label">REF/LIENS</div>
+
+  <!-- LITBUY -->
+  <a class="card" href="https://litbuy.com/register?inviteCode=ERWVN" target="_blank" rel="noopener">
+    <div class="card-logo" style="background:#FFD600;">
+      <img src="https://litbuy.com/favicon.ico" alt="Litbuy"
+           onerror="this.outerHTML='<div class=\'card-logo\' style=\'background:#FFD600;font-size:26px;\'>🔥</div>'">
+    </div>
+    <div class="card-body">
+      <div class="card-title">CRÉER SON COMPTE LITBUY</div>
+      <div class="card-sub">-40% DE RÉDUCTION · BEST AGENT 9€/KG 📦</div>
+    </div>
+  </a>
+
+  <!-- TELEGRAM -->
+  <a class="card" href="https://t.me/+o6PkzeL3r0RmMjdk" target="_blank" rel="noopener">
+    <div class="card-logo" style="background:#29B6F6;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram"
+           onerror="this.outerHTML='<div style=\'font-size:26px;\'>✈️</div>'">
+    </div>
+    <div class="card-body">
+      <div class="card-title">CANAL AVEC TOUTES LES REFS 🥂</div>
+      <div class="card-sub">1:1 / AUTHENTIQUE</div>
+    </div>
+  </a>
+
+  <!-- SPREADSHEET -->
+  <a class="card" href="https://docs.google.com/spreadsheets/d/1wHssMseP0J8ODD71oB-NtWzUnKapKXsxi7fy11tw290/edit?usp=sharing" target="_blank" rel="noopener">
+    <div class="card-logo" style="background:#1E8E3E;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Google_Sheets_2020_Logo.svg" alt="Sheets"
+           onerror="this.outerHTML='<div style=\'font-size:26px;\'>📊</div>'">
+    </div>
+    <div class="card-body">
+      <div class="card-title">SPREADSHEETS 1:1 �</div>
+      <div class="card-sub">QUE DU RÉEL ICI · AUTHENTIQUE</div>
+    </div>
+  </a>
+
+  <!-- SECTION : AIDE -->
+  <div class="section-label">AIDE</div>
+
+  <!-- DISCORD -->
+  <a class="card" href="https://discord.gg/pCUhmjJGn" target="_blank" rel="noopener">
+    <div class="card-logo" style="background:#5865F2;">
+      <img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" alt="Discord"
+           onerror="this.outerHTML='<div style=\'font-size:26px;\'>💬</div>'">
+    </div>
+    <div class="card-body">
+      <div class="card-title">DISCORD ENTRAIDE ❓</div>
+      <div class="card-sub">REJOINS LE SERVEUR</div>
+    </div>
+  </a>
+
+</div>
+</body>
+</html>
